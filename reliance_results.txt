@@ -1,0 +1,70 @@
+--- Country-to-Country Reliance Analysis (LCE %) ---
+
+Interpretation: 'Target Country' receives X% of its total requirement from 'Source Country'.
+'Unknown/Stock' represents the portion of demand that could not be mapped to a specific upstream source.
+
+[Mining -> Processing]
+Target Country  | Reliance Breakdown                                                              
+------------------------------------------------------------------------------------------------------------------------
+  ARG             | ARG: 59.8%, AUS: 39.4%, CHL: 0.8%
+  AUS             | AUS: 92.6%, CHL: 7.4%
+  BOL             | BOL: 84.8%, AUS: 9.0%, CHL: 6.3%
+  BRA             | BRA: 77.2%, AUS: 13.4%, CHL: 9.4%
+  CHL             | CHL: 97.0%, AUS: 3.0%
+  CHN             | AUS: 53.9%, CHN: 31.1%, NGA: 4.8%, CHL: 3.6%, ZWE: 3.2%, ARG: 1.6%, CAN: 1.0%, BRA: 0.5%, PRT: 0.3%
+  GBR             | AUS: 58.8%, CHL: 41.2%
+  JPN             | ARG: 55.9%, AUS: 44.1%
+  KOR             | AUS: 58.8%, CHL: 41.2%
+  RUS             | AUS: 58.8%, CHL: 41.2%
+  USA             | AUS: 65.2%, ARG: 27.7%, CHL: 7.0%, USA: 0.2%
+
+
+[Processing -> Processing]
+Target Country  | Reliance Breakdown                                                              
+------------------------------------------------------------------------------------------------------------------------
+  CHN             | CHN: 63.9%, CHL: 25.8%, USA: 5.4%, ARG: 3.6%, RUS: 0.7%, BRA: 0.5%, GBR: 0.1%
+  GBR             | CHN: 73.3%, CHL: 14.9%, USA: 10.4%, RUS: 0.7%, BRA: 0.5%, GBR: 0.1%
+  JPN             | ARG: 67.1%, CHN: 32.9%
+  KOR             | CHN: 60.5%, CHL: 31.8%, ARG: 3.9%, USA: 2.5%, RUS: 0.7%, BRA: 0.4%, GBR: 0.1%
+  RUS             | CHN: 72.6%, CHL: 14.5%, USA: 9.0%, ARG: 2.6%, RUS: 0.7%, BRA: 0.5%, GBR: 0.1%
+  USA             | CHL: 91.4%, USA: 8.6%
+
+
+[Processing -> Cathode]
+Target Country  | Reliance Breakdown                                                              
+------------------------------------------------------------------------------------------------------------------------
+  CAN             | CHL: 71.9%, ARG: 23.3%, BOL: 1.7%, RUS: 1.7%, BRA: 1.1%, GBR: 0.3%
+  CHN             | CHN: 82.4%, CHL: 12.3%, ARG: 3.7%, RUS: 0.5%, USA: 0.4%, BOL: 0.3%, BRA: 0.2%, GBR: 0.1%, AUS: 0.1%
+  DEU             | CHN: 66.2%, CHL: 21.3%, ARG: 5.1%, USA: 3.2%, RUS: 2.2%, GBR: 0.8%, AUS: 0.6%, BOL: 0.4%, BRA: 0.2%
+  JPN             | CHN: 63.3%, CHL: 17.3%, JPN: 8.7%, ARG: 3.9%, USA: 3.0%, RUS: 2.0%, GBR: 0.8%, AUS: 0.5%, BOL: 0.3%, BRA: 0.2%
+  KOR             | CHN: 61.0%, KOR: 16.5%, CHL: 15.1%, USA: 2.4%, RUS: 1.9%, ARG: 1.4%, AUS: 0.7%, GBR: 0.5%, BRA: 0.4%, BOL: 0.1%
+  POL             | CHN: 100.0%
+  TWN             | CHL: 71.9%, ARG: 23.3%, BOL: 1.7%, RUS: 1.7%, BRA: 1.1%, GBR: 0.3%
+  USA             | USA: 100.0%
+  VNM             | CHL: 71.9%, ARG: 23.3%, BOL: 1.7%, RUS: 1.7%, BRA: 1.1%, GBR: 0.3%
+
+
+[Cathode -> Battery]
+Target Country  | Reliance Breakdown                                                              
+------------------------------------------------------------------------------------------------------------------------
+  China           | CHN: 93.2%, KOR: 5.0%, JPN: 1.4%, TWN: 0.3%, POL: 0.1%, VNM: 0.0%, DEU: 0.0%, CAN: 0.0%
+  Czechia         | CHN: 75.2%, KOR: 13.4%, JPN: 10.7%, POL: 0.7%
+  France          | CHN: 75.4%, KOR: 21.4%, JPN: 3.0%, POL: 0.2%
+  Germany         | CHN: 75.2%, KOR: 13.4%, JPN: 10.7%, POL: 0.7%
+  Hungary         | KOR: 51.4%, CHN: 48.6%
+  India           | CHN: 87.8%, KOR: 10.7%, JPN: 1.5%
+  Italy           | CHN: 99.3%, TWN: 0.5%, KOR: 0.1%, VNM: 0.0%, CAN: 0.0%, JPN: 0.0%, DEU: 0.0%
+  Japan           | CHN: 43.6%, KOR: 28.3%, JPN: 27.6%, POL: 0.3%, DEU: 0.1%
+  Malaysia        | CHN: 68.8%, KOR: 19.8%, JPN: 10.7%, POL: 0.7%
+  Poland          | KOR: 53.9%, CHN: 46.1%
+  Singapore       | CHN: 75.2%, KOR: 13.4%, JPN: 10.7%, POL: 0.7%
+  South Korea     | CHN: 68.1%, KOR: 22.2%, JPN: 9.4%, POL: 0.4%
+  Sweden          | CHN: 74.5%, KOR: 18.1%, JPN: 6.8%, TWN: 0.3%, POL: 0.2%, USA: 0.1%, DEU: 0.0%, VNM: 0.0%, CAN: 0.0%
+  Taiwan, Province of China | CHN: 66.4%, KOR: 18.7%, JPN: 14.3%, POL: 0.6%, DEU: 0.0%
+  Thailand        | CHN: 75.2%, KOR: 13.4%, JPN: 10.7%, POL: 0.7%
+  Turkey          | CHN: 86.8%, KOR: 7.1%, JPN: 5.6%, POL: 0.4%, TWN: 0.2%
+  UK              | CHN: 75.2%, KOR: 13.4%, JPN: 10.7%, POL: 0.7%
+  USA             | CHN: 38.8%, KOR: 38.1%, JPN: 21.3%, USA: 1.5%, DEU: 0.2%, TWN: 0.0%, POL: 0.0%
+  Various         | CHN: 87.8%, KOR: 10.7%, JPN: 1.6%
+
+
